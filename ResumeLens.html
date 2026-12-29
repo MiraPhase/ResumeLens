@@ -183,8 +183,8 @@ textarea{display:block;width:100%;height:170px;margin:15px 0}
 <div>
 <h1>Codex 续聊后，<br><em>额度突然少了？</em></h1>
 <p>对比续聊前后的缓存命中率，定位未缓存输入突增的那一轮。日志只在你的电脑上处理。</p>
-<div class="actions"><a class="btn primary buy" href="#compare">Pro 详情 <span class="price">¥9.90</span></a><button class="btn secondary" data-try>免费自查</button></div>
-<small>开售前可免费试用。一次买断，支持离线使用。</small>
+<div class="actions"><a class="btn primary buy" target="_blank" rel="noopener noreferrer" href="https://zhuankuai.com/o/bread/uCjnVU8Ny">购买 Pro <span class="price">¥9.90</span></a><button class="btn secondary" data-try>免费自查</button></div>
+<small>在砖块儿付款后下载，一次买断当前版本。</small>
 </div>
 <figure>
 <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" aria-label="示例图。间隔 8 小时 50 分钟，缓存命中率从 99.6% 降至 2.6%，下一次恢复。">
@@ -203,11 +203,11 @@ textarea{display:block;width:100%;height:170px;margin:15px 0}
 </div>
 <section id="compare" class="feature">
 <div><h2>一条，还是整个目录？</h2><p>偶尔核对一次，用免费版就够了。经常在多个项目间切换，Pro 可以一次读完整个目录，按异常规模排序。可先用<button class="link" data-demo>模拟数据试筛选</button>。</p>
-<a class="link buy" href="#release">Pro · ¥9.90　开售通知</a></div>
+<a class="link buy" target="_blank" rel="noopener noreferrer" href="https://zhuankuai.com/o/bread/uCjnVU8Ny">购买 Pro · ¥9.90</a></div>
 <div class="compare"><b>功能</b><b>免费版</b><b>Pro</b><span>每次检查</span><span>单个文件</span><span>批量 / 目录</span><span>本地缓存对比</span><span>支持</span><span>支持</span><span>按项目和间隔筛选</span><span>无</span><span>支持</span><span>导出 CSV、交接模板</span><span>无</span><span>支持</span><span>Windows 快捷扫描器</span><span>无</span><span>支持</span></div>
 </section>
 <section class="faq" id="faq"><h2>常见问题</h2><div>
-<details id="release"><summary>开售时怎么收到通知？</summary><p>Pro 暂未开售。可到 <a class="link" href="https://github.com/MiraPhase/ResumeLens" target="_blank" rel="noopener noreferrer">GitHub 项目页</a>，在 Watch → Custom 中勾选 Releases 并保存。开售时会发布新版本。也可以收藏本页，稍后直接查看。</p></details>
+
 <details><summary>能确认扣了多少额度吗？</summary><p>不能。ResumeLens 读取 Codex 记录的输入与缓存 token，帮助定位值得检查的请求。订阅扣减还受到模型、输出和其他任务影响，请以官方账单和额度页面为准。</p></details>
 <details><summary>购买后能拿到什么？</summary><p>一个可下载的 ZIP 包，内含可离线打开的 Pro 网页、可选的 Windows 本地扫描脚本和使用说明。Pro 网页无需安装软件，推荐桌面版 Chrome 或 Edge。Windows 脚本需 Python 3.11 或更新版本。当前版本一次付费，不自动续费。</p></details>
 <details><summary>支持哪些日志？</summary><p>支持近 30 天内带有用量记录的 Codex 本地 rollout JSONL 主会话。压缩、云端和缺少用量字段的日志无法分析。购买前请先用免费版检查文件是否兼容。</p></details>
@@ -239,7 +239,7 @@ textarea{display:block;width:100%;height:170px;margin:15px 0}
 <div id="fine"></div>
 <details><summary>怎么看这份报告？</summary><p>以同一会话中相邻的用量事件为准。前次输入至少 5 万 token 且缓存命中率至少 80%，停顿至少 1 分钟，才进入对照。若本次缓存命中率低于 10% 且未缓存输入至少 5 万，则记为一次异常。2 小时仅用于分组，不代表缓存期限。</p><p>同一文件优先采用带响应 ID 的逐次用量记录，按 ID 去重。没有这类记录时读取旧版累计计数。混合格式可能遗漏升级前的片段。模型名有记录且前后不同时，标注“已切换模型”。</p><p>记录间隔可能包含后台任务、上下文压缩或模型切换。输入量不等于订阅扣费。续聊前检查按上次输入量排列，不预测下次命中率。CSV 仅含异常，打印仅含已显示内容。</p></details>
 <details><summary>读取情况和隐私</summary><p id="health"></p><p>目录和会话标识只在本地显示。导出的小时与 token 数也可能被关联，分享前请核对。浏览器分析只驻留在本页内存。使用 Windows 脚本生成的本地快照会保留在电脑上，请勿分享快照。</p></details>
-<div id="upgrade" hidden><p>想一次检查所有项目？</p><a class="link buy" href="#release">Pro · ¥9.90　开售通知</a></div>
+<div id="upgrade" hidden><p>想一次检查所有项目？</p><a class="link buy" target="_blank" rel="noopener noreferrer" href="https://zhuankuai.com/o/bread/uCjnVU8Ny">购买 Pro · ¥9.90</a></div>
 </div></section>
 </main>
 <footer><span>ResumeLens · 独立开发，与 OpenAI 无隶属关系</span><button id="about">字体许可</button><div id="license" hidden style="white-space:pre-wrap;overflow-wrap:anywhere;width:100%">Copyright 2019 The Sora Project Authors (https://github.com/sora-xor/sora-font)

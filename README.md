@@ -1,5 +1,7 @@
 # ResumeLens
 
+[购买 Pro 1.1 离线版 · ¥9.90](https://zhuankuai.com/o/bread/uCjnVU8Ny)　一次买断，付款后在订单内下载 ZIP。解压后用电脑浏览器打开 Pro.html。只查一个会话可用下方免费版。
+
 [直接自查](https://resumelens.xstephenmoody1982x.chatgpt.site/) · [试用模拟数据](https://resumelens.xstephenmoody1982x.chatgpt.site/#demo) · [下载单文件版](https://github.com/MiraPhase/ResumeLens/releases/latest/download/ResumeLens.html)
 
 隔夜打开一条很长的 Codex 对话，发了一句话，输入里有多少来自缓存？
@@ -22,7 +24,7 @@ Open [ResumeLens.html](https://github.com/MiraPhase/ResumeLens/releases/latest/d
 
 To reproduce a cache drop without using private data, run `python example.py` in a writable copy of this repository. It creates a synthetic file called `rollout-resumelens-demo.jsonl` alongside the script and refuses to overwrite a file. Select it in the free tool. Expect **3** unique responses and **1** flagged interval. The previous request was 99.6% cached. After 8 h 50 min the share fell to 2.6%, leaving 253,400 − 6,520 = **246,880** uncached input tokens. The duplicated response and a counter snapshot do not increase the count.
 
-The free single-session tool works offline, has no signup and is free to use for personal analysis. Source is visible in the HTML. There is no open-source license grant for the app. Pro is a separate, optional one-time purchase planned at CNY 9.90 for multi-session scans, project filtering, CSV and handoff templates. No payment is needed for the example or single-file results.
+The free single-session tool works offline, has no signup and is free to use for personal analysis. Source is visible in the HTML. There is no open-source license grant for the app. Pro is a separate, optional one-time purchase at CNY 9.90 for multi-session scans, project filtering, CSV and handoff templates. No payment is needed for the example or single-file results.
 
 ## 如何理解数字
 
@@ -32,7 +34,7 @@ The free single-session tool works offline, has no signup and is free to use for
 
 间隔可能是工具执行或其他后台活动。2 小时是对照分组的选择，不代表服务端缓存期限。日志无法用来推断实际扣费，也不能预测下一次请求的缓存命中率。工具不修改 Codex，不发送预热请求。
 
-可在本仓库 Watch → Custom 中勾选 Releases 接收开售时的版本通知。请勿把日志上传到 GitHub。
+可在本仓库 Watch → Custom 中勾选 Releases 接收版本通知。请勿把日志上传到 GitHub。
 
 ## Privacy
 
